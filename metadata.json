@@ -1,0 +1,11 @@
+{
+  "name": "SkyCast Weather",
+  "description": "A professional, minimalist weather application featuring real-time data, 7-day forecasts, and interactive weather maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "real-time-data",
+    "interactive-maps"
+  ]
+}
